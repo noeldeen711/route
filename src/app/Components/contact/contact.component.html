@@ -1,0 +1,52 @@
+<h1 style=" font-weight: bold; text-align: center; padding-block: 20px;">Contact Section</h1>
+
+<div style="  margin: auto; width: 100%; padding-block: 40px;" class="container">
+
+    <p [class.d-none]="!userName">UserName</p>
+     <div style="padding-block: 15px; text-align: center;" class="input-group">
+    
+    <span class="input-group-text" style="color: rgba(0, 0, 0, 0.503);">UserName</span>
+    <input [(ngModel)]="userName" name="userName" type="text" class="form-control" placeholder="Enter your name">
+    <input type="text" class="form-control d-none" placeholder="Hidden input">
+  </div>
+
+    <p [class.d-none]="!userAge">UserAge</p>
+     <div style="padding-block: 15px; text-align: center;" class="input-group">
+    
+    <span class="input-group-text" style="color: rgba(0, 0, 0, 0.503);">UserAge</span>
+    <input [(ngModel)]="userAge" name="userAge" type="number" class="form-control" placeholder="Enter your Age">
+    <input type="number" class="form-control d-none" placeholder="Hidden input">
+  </div>
+
+  <p [class.d-none]="!userEmail">userEmail</p>
+     <div style="padding-block: 15px; text-align: center;" class="input-group">
+    
+    <span class="input-group-text" style="color: rgba(0, 0, 0, 0.503);">userEmail</span>
+    <input [(ngModel)]="userEmail" name="userEmail" type="text" class="form-control" placeholder="Enter your Email">
+    <input type="text" class="form-control d-none" placeholder="Hidden input">
+  </div>
+
+  <p [class.d-none]="!userPassword">userPassword</p>
+     <div style="padding-block: 15px; text-align: center;" class="input-group">
+    
+    <span class="input-group-text" style="color: rgba(0, 0, 0, 0.503);">userPassword</span>
+    <input [(ngModel)]="userPassword" name="userPassword" type="text" class="form-control" placeholder="Enter your Password">
+    <input type="text" class="form-control d-none" placeholder="Hidden input">
+  </div>
+
+    <button style=" color: white; font-weight: bold; margin-left: auto; margin-block: 20px;" type="button" class="btn btn-info">Send Message</button>
+
+
+    <script>
+        if (input.value.trim() !== '') {
+  document.querySelectorAll('.my-text').forEach(p => {
+    p.classList.remove('d-none');
+  });
+}else{
+    document.querySelectorAll('.my-text').forEach(p => {
+    p.classList.add('d-none');
+  });
+}
+    </script>
+
+</div>
